@@ -44,7 +44,8 @@ let pendingBonusVragen = [];
 // =================================================
 // TIMER 
 // =================================================
-
+// total game time in seconds (used for the countdown and to calculate time spent)
+const TOTAAL_SECONDEN = 60 * 60;
 
 //  timer in the game, counts down to give a sence of urgency
 if (
@@ -54,7 +55,7 @@ if (
     const timerElement = document.getElementById("timer");
 
     if (!localStorage.getItem("totalSeconds")) {
-        localStorage.setItem("totalSeconds", 60 * 60);
+        localStorage.setItem("totalSeconds", TOTAAL_SECONDEN);
     }
 
     // counting down as time moves on
@@ -200,7 +201,7 @@ function startGame(gekozenTeam) {
     localStorage.setItem("opdracht", 0);
     localStorage.setItem("correct", 0);
     localStorage.setItem("score", 0);
-    localStorage.setItem("totalSeconds", 60 * 60);
+    localStorage.setItem("totalSeconds", TOTAAL_SECONDEN);
 
     localStorage.removeItem("bonusVragen");
     localStorage.removeItem("simon_done"); 
@@ -1846,21 +1847,17 @@ function controleerCode(index) {
         if (correcteCodes[0] && correcteCodes[1]) {
 
             const eindScore = localStorage.getItem("score");
-            const eindTijd = localStorage.getItem("totalSeconds");
 
-            let totalSeconds = parseInt(eindTijd);
+            // totalSeconds is the time LEFT, so time spent = total - left
+            const resterend = parseInt(localStorage.getItem("totalSeconds"));
+            const bestedeSeconden = TOTAAL_SECONDEN - (isNaN(resterend) ? TOTAAL_SECONDEN : resterend);
 
-            let minutes = Math.floor(totalSeconds / 60);
-            let seconds = totalSeconds % 60;
-
+            let minutes = Math.floor(bestedeSeconden / 60);
+            let seconds = bestedeSeconden % 60;
             if (seconds < 10) seconds = "0" + seconds;
 
             localStorage.setItem("eindScore", eindScore);
-
-            localStorage.setItem(
-                "eindTijd",
-                minutes + ":" + seconds
-            );
+            localStorage.setItem("eindTijd", minutes + ":" + seconds);
 
             window.location.href = "video/video.html?team=" + team + "&type=outro";
         }
