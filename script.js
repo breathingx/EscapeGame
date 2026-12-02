@@ -837,7 +837,7 @@ function verwerkActie() {
             if (huidigeOpdracht === totaal_opdrachten - 1) {
                 actieBtn.textContent = "Ga verder";
             } else {
-                actieBtn.textContent = "Naar volgende opdracht";
+                actieBtn.textContent = "Naar de volgende opdracht";
             }
         
             actieBtn.classList.add("correct-state");
@@ -1553,13 +1553,13 @@ function correctAnswer(chipElement) {
   const yPos = (rect.top + (rect.height / 2)) / window.innerHeight;
 
   confetti({
-    particleCount: 20,
-    spread: 70,
-    startVelocity: 15,
-    origin: { x: xPos, y: yPos },
-    colors: ['#00F280', '#FFD700', '#8268FF', '#FF5733', '#0091FF'],
-    zIndex: 100
-  });
+        particleCount: 50,
+        spread: 100,
+        startVelocity: 15,
+        origin: { x: xPos, y: yPos },
+        colors: ['#00F280', '#FFD700', '#8268FF', '#FF5733', '#0091FF'],
+        zIndex: 100
+    });
 }
 
 function endTruthLie() { //restore original template
@@ -1833,16 +1833,16 @@ function toonBonusPopup() {
     lijst.innerHTML = "";
 
     // show an explanation when no bonus questions have been unlocked yet
-    if (verzameldeBonusVragen.length === 0) {
-        lijst.innerHTML = `
-            <div class="bonusLeeg">
-                <p>Hier vind je zo de bonus vragen, als je goed op let krijg je misschien hier en daar zelfs wel een hint.</p>
-            </div>
-        `;
+    // if (verzameldeBonusVragen.length === 0) {
+    //     lijst.innerHTML = `
+    //         <div class="bonusLeeg">
+    //             <p>Hier vind je zo de bonus vragen, als je goed op let krijg je misschien hier en daar zelfs wel een hint.</p>
+    //         </div>
+    //     `;
 
-        overlay.style.display = "flex";
-        return;
-    }
+    //     overlay.style.display = "flex";
+    //     return;
+    // }
 
     // generate a block for each collected bonus question
     verzameldeBonusVragen.forEach((bonus, index) => {
@@ -1855,7 +1855,7 @@ function toonBonusPopup() {
                 ${
                     bonus.gehaald
                     ? `
-                        <div class="bonusCorrectRow bonus-correct ${team}">
+                        <div class="bonusCorrectRow bonus-correct">
                             <span class="bonusAntwoord">
                                 ${bonus.antwoord}
                             </span>
@@ -1869,6 +1869,8 @@ function toonBonusPopup() {
                         <input
                             type="text"
                             id="bonusInput${index}"
+                            value="${bonus.invoer || ''}"
+                            oninput="verzamelBonusInvoer(${index})"
                             onkeydown="if(event.key === 'Enter') {
                                 event.preventDefault();
                                 event.stopPropagation();
@@ -1880,7 +1882,10 @@ function toonBonusPopup() {
                             Controleer
                         </button>
 
-                        <p id="bonusFeedback${index}"></p>
+                        <p
+                            id="bonusFeedback${index}"
+                            class="${bonus.fout ? 'bonus-feedback-fout' : ''}"
+                        >${bonus.fout ? "Onjuist" : ""}</p>
                     `
                 }
 
@@ -1891,8 +1896,19 @@ function toonBonusPopup() {
     overlay.style.display = "flex";
 }
 
-// Checks whether the answer to a bonus question is correct
-// and awards bonus points when successful
+
+// Beweaart huidige bonus antwoord
+function verzamelBonusInvoer(index) {
+
+    const input = document.getElementById(`bonusInput${index}`);
+
+    verzameldeBonusVragen[index].invoer = input.value;
+
+    localStorage.setItem("bonusVragen", JSON.stringify(verzameldeBonusVragen));
+}
+
+// Controleert het antwoord op een bonusvraag
+// en geeft bonuspunten wanneer het antwoord goed is
 function controleerBonus(index) {
 
     const bonus = verzameldeBonusVragen[index];
@@ -1900,26 +1916,21 @@ function controleerBonus(index) {
     if (bonus.gehaald) return;
 
     const input = document.getElementById(`bonusInput${index}`);
+    const invoer = input.value.trim().toUpperCase();
 
-    const invoer = input.value
-        .trim()
-        .toUpperCase();
-
-    // mark the question as completed and award points
+    // Goed antwoord
     if (invoer === bonus.antwoord.trim().toUpperCase()) {
 
         bonus.gehaald = true;
         score += 3;
         localStorage.setItem("score", score);
 
-        document.getElementById("scoreDisplay").textContent =
-            String(score).padStart(5, '0');
-
+        document.getElementById("scoreDisplay").textContent = String(score).padStart(5, '0');
 
         const bonusBlok = input.parentElement;
         const knop = bonusBlok.querySelector("button");
 
-        // replace the input field with the correct answer display
+        // Vervang het invoerveld door het juiste antwoord
         bonusBlok.innerHTML = `
             <p>${bonus.vraag}</p>
 
@@ -1935,16 +1946,34 @@ function controleerBonus(index) {
         `;
 
 
-        localStorage.setItem(
-            "bonusVragen",
-            JSON.stringify(verzameldeBonusVragen)
-        );
+        localStorage.setItem("bonusVragen", JSON.stringify(verzameldeBonusVragen));
+
+        // Confetti
+        const rect = bonusBlok.getBoundingClientRect();
+        const xPos = (rect.left + rect.width / 2) / window.innerWidth;
+        const yPos = (rect.top + rect.height / 2) / window.innerHeight;
+
+        confetti({
+            particleCount: 50,
+            spread: 100,
+            startVelocity: 15,
+            origin: { x: xPos, y: yPos },
+            colors: ['#00F280', '#FFD700', '#8268FF', '#FF5733', '#0091FF'],
+            zIndex: 1000
+        });
 
     } else {
-        // when the answer is wrong
-        input.classList.add("bonus-fout");
+        // Fout antwoord
+        input.classList.remove("bonus-fout");
+        void input.offsetWidth;
+        input.classList.add("bonus-fout")
 
+        verzameldeBonusVragen[index].fout = true;
+
+        localStorage.setItem("bonusVragen", JSON.stringify(verzameldeBonusVragen));
         document.getElementById(`bonusFeedback${index}`).textContent = "Onjuist";
+
+        setTimeout(() => {input.classList.remove("bonus-fout")}, 600);
     }
 }
 
@@ -1969,115 +1998,6 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 
 
-
-// // =================================================
-// // TEAM CODES
-// // =================================================
-
-
-// // initializes the team code page and displays the player's own code and the other team slots
-// if (window.location.pathname.includes("codes.html")) {
-
-//     const team = localStorage.getItem("team");
-
-//     const alleTeams = ["aandrijving", "programma", "klankbron"];
-
-//     const andereTeams = alleTeams.filter(t => t !== team);
-
-//     document.getElementById("scoreDisplay").textContent =
-//     String(localStorage.getItem("score") || 0).padStart(5, '0');
-
-//     document.getElementById("eigenTeamBlok").classList.add(team);
-//     document.getElementById("team2Blok").classList.add(andereTeams[0]);
-//     document.getElementById("team3Blok").classList.add(andereTeams[1]);
-
-//     document.getElementById("eigenTeamTitel").textContent = "Team: " + team;
-//     document.getElementById("eigenCode").textContent =
-//         "Jullie code: " + teamCodes[team];
-
-//     document.getElementById("team2Naam").textContent =
-//         "Team: " + andereTeams[0];
-
-//     document.getElementById("team3Naam").textContent =
-//         "Team: " + andereTeams[1];
-
-//     document.getElementById("team2Input").addEventListener("input", (e) => {
-//         e.target.value = e.target.value.toUpperCase();
-//     });
-
-//     document.getElementById("team3Input").addEventListener("input", (e) => {
-//         e.target.value = e.target.value.toUpperCase();
-//     });
-// }
-
-// // checks whether a submitted team code is correct
-// // when both codes are found, the game is completed
-// function controleerCode(index) {
-
-
-//     const team = localStorage.getItem("team");
-    
-//     const alleTeams = ["aandrijving", "programma", "klankbron"];
-//     const andereTeams = alleTeams.filter(t => t !== team);
-
-//     const inputId = index === 0 ? "team2Input" : "team3Input";
-//     const feedbackId = index === 0 ? "team2Feedback" : "team3Feedback";
-//     const blokId = index === 0 ? "team2Blok" : "team3Blok";
-
-//     const input = document.getElementById(inputId);
-//     const feedback = document.getElementById(feedbackId);
-//     const blok = document.getElementById(blokId);
-
-//     const invoer = input.value.trim().toUpperCase();
-
-//     const juisteCode = teamCodes[andereTeams[index]];
-
-//     // if both team codes are known save the final score and remaining time
-//     if (invoer === juisteCode) {
-
-//         correcteCodes[index] = true;
-
-//         const knop = blok.querySelector("button");
-
-//         blok.innerHTML = `
-//             <h2>
-//                 Team: ${andereTeams[index]}
-//             </h2>
-
-
-//             <div class="codeCorrect">
-//                 ${juisteCode}
-//             </div>
-
-//         `;
-
-//         if (correcteCodes[0] && correcteCodes[1]) {
-
-//             const eindScore = localStorage.getItem("score");
-//             const eindTijd = localStorage.getItem("totalSeconds");
-
-//             let totalSeconds = parseInt(eindTijd);
-
-//             let minutes = Math.floor(totalSeconds / 60);
-//             let seconds = totalSeconds % 60;
-
-//             if (seconds < 10) seconds = "0" + seconds;
-
-//             localStorage.setItem("eindScore", eindScore);
-
-//             localStorage.setItem(
-//                 "eindTijd",
-//                 minutes + ":" + seconds
-//             );
-
-//             window.location.href = "video/video.html?team=" + team + "&type=outro";
-//         }
-
-//     } else {
-
-//         feedback.textContent = "Onjuist";
-//     }
-// }
 
 // =================================================
 // NEW TEAM CODES
