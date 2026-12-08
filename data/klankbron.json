@@ -16,7 +16,8 @@
                 "_bonus": [
                     {
                         "_vraag": "the bonus question",
-                        "_antwoord": "answer to the bonus question"
+                        "_antwoord": "answer to the bonus question",
+                        "_hint": "hint to the bonus question"
                     }
                 ]
             }
@@ -31,26 +32,27 @@
 
             "type": "fysiek",
 
-            "uitleg": "Om de klankbron van de muziekmachine terug te vinden hebben jullie eerst wat muzikale kennis nodig.\n\nWe beginnen bij de basis...\n\nZoek in de ruimte naar een ladder en zoek in de koffer naar een xylofoon met\n'Opdracht 1'\n\nKun jij dit omzetten in cijfers?\n\nTIFALASOL",
+            "uitleg": "Om de klankbron van de muziekmachine terug te vinden hebben jullie eerst wat muzikale kennis nodig.\n\nWe beginnen bij de basis...\n\nZoek in de ruimte naar een ladder en zoek in de koffer naar een xylofoon met 'Opdracht 1'\n\nKun jij dit omzetten in cijfers?\n\nTIFALASOL",
 
             "invoerType": "blokken",
 
-            "aantalBlokken": 6,
+            "aantalBlokken": 5,
 
-            "antwoord": "KLA111",
+            "antwoord": "62541",
 
             "hints": [
                 "De letters op de xylofoon en de ladder betekenen niet hetzelfde… maar horen wel bij elkaar.",
-                "Zoek de volgorde van laag naar hoog en probeer de systemen te koppelen."
+                "Begin bij de laagste Do"
             ],
 
             "tussenPagina": {
-                "tekst": "Zoek de toonladder",
+                "tekst": "Ga naar het hoofdstuk MUSIC in de tentoonstelling en zoek het oranje spelstation van Team Klankbron. Daar wacht jullie eerste opdracht.",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel theepotten heb je geteld in de tentoonstelling?",
-                        "antwoord": "++++++++++ANTWOORD\nPLACEHOLDER++++++++++"
+                        "antwoord": "24",
+                        "hint": "hedendaagse kunstenaars ook nog muziekmachines maken? In de tentoonstelling vind je bijvoorbeeld het werk van Jelle Mastenbroek"
                     }
                 ]
             }
@@ -60,7 +62,7 @@
         {
             "nummer": "2",
 
-            "naam": "De voice of speelklok",
+            "naam": "De Voice of Speelklok",
 
             "type": "game",
 
@@ -74,12 +76,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 2++++++++++",
+                "tekst": "Nu je snapt hoe de westerse toonladder werkt kun je hem gaan zingen!\n\nRaak de juiste tonen met je stem zodat je door kan naar de volgende opdracht.",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel kilo weegt de grootste klok in de Domtoren?",
-                        "antwoord": "8227"
+                        "antwoord": "8227",
+                        "hint": "een grote kerkklok duizenden kilo's kan wegen? Hoe groter de klok, hoe luider hij klinkt."
                     }
                 ]
             }
@@ -92,22 +95,23 @@
 
             "type": "game",
 
-            "uitleg": "Naast echte instrumenten zitten er ook klanken verstopt in objecten waarvan je het niet verwacht.\n\nLuister naar de fragmenten en kies steeds de afbeelding van de juiste klankbron.",
+            "uitleg": "Geen uitleg",
 
             "antwoord": "KLA333",
 
             "hints": [
-                "++++++++++HINT 1\nPLACEHOLDER++++++++++",
-                "++++++++++HINT 2\nPLACEHOLDER++++++++++"
+                "De geluiden die hoort zijn allemaal te vinden in de tentoonstelling",
+                "Soms komen de geluiden uit echte instrumenten, maar soms ook uit alledaagse objecten..."
             ],
 
             "tussenPagina": {
-                "tekst": "Loop naar de fruitmachine",
+                "tekst": "Naast echte instrumenten zitten er ook klanken verstopt in objecten waarvan je het niet verwacht.\n\nLuister naar de fragmenten en kies steeds de afbeelding van de juiste klankbron.",
 
                 "bonus": [
                     {
                         "vraag": "Welk instrument vindt zijn oorsprong in Australië?",
-                        "antwoord": "digeridoo"
+                        "antwoord": "digeridoo",
+                        "hint": "mensen over de hele wereld muziek maken met hun eigen instrumenten? Sommige instrumenten zijn zelfs typisch voor één land."
                     }
                 ]
             }
@@ -120,7 +124,11 @@
 
             "type": "game",
 
-            "uitleg": "De dief heeft de melodie uit de muziekmachine gehaald en ergens in het museum verstopt.\n\nEr gaat een gerucht dat de melodie is opgebroken en verscholen ligt in... stukken fruit!\n\nLuister naar het audiofragment en ontrafel de driecijferige code.",
+            "uitleg": "Luister naar het audiofragment en ontrafel de driecijferige code.",
+
+            "invoerType": "blokken",
+
+            "aantalBlokken": 3,
 
             "antwoord": "684",
 
@@ -130,12 +138,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 4++++++++++",
+                "tekst": "De dief heeft de melodie uit de muziekmachine gehaald en ergens in het museum verstopt.\n\nEr gaat een gerucht dat de melodie is opgebroken en verscholen ligt in... stukken fruit! Loop naar de fruitmachine.",
 
                 "bonus": [
                     {
                         "vraag": "Vul in:\nRitme = __________ + __________ + ___________",
-                        "antwoord": "maatsoort + accent + tempo"
+                        "antwoord": "maatsoort + accent + tempo",
+                        "hint": "ritme niet alleen gaat over hoe snel muziek klinkt?"
                     }
                 ]
             }
@@ -148,7 +157,7 @@
 
             "type": "fysiek",
 
-            "uitleg": "Geluid kun je niet alleen horen, maar ook zien als golfvorm.\n\nDe dief heeft een geheime aanwijzing verstopt in een muziekstuk.\n\nKijk in de koffer\n\nKun jij ontrafelen wat er staat?",
+            "uitleg": "Kijk in de koffer\n\nKun jij ontrafelen wat er staat?",
 
             "invoerType": "blokken",
 
@@ -162,12 +171,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "Ga naar de plek waar boem en pats elkaar afwisselen…",
+                "tekst": "Geluid kun je niet alleen horen, maar ook zien als golfvorm.\n\nDe dief heeft een geheime aanwijzing verstopt in een muziekstuk.",
 
                 "bonus": [
                     {
                         "vraag": "Hoe noem je de bekendste toonladder in het Westen?",
-                        "antwoord": "diatonische toonladder"
+                        "antwoord": "diatonische toonladder",
+                        "hint": "de meeste bekende westerse liedjes gebruikmaken van een toonladder met zeven verschillende tonen?"
                     }
                 ]
             }
@@ -180,9 +190,9 @@
 
             "type": "fysiek",
 
-            "uitleg": "Een muziekmachine heeft meer dan alleen een melodie…\n\nZonder ritme valt alles stil.\n\nOp de console staan 3 blauwe knoppen\n\n(links → rechts).\n\nElke knop hoort bij een voorbeeld fragment.\n\nLuister goed en tel:",
+            "uitleg": "Op de console staan 3 blauwe knoppen\n\nElke knop hoort bij een voorbeeld fragment.\n\nLuister naar de fragmenten onder alle 3 de knoppen(links → rechts).\n\n. Tel wat je hoort!",
 
-            "antwoord": "3-6-5",
+            "antwoord": "5-6-3",
 
             "hints": [
                 "Tel per knop steeds maar één soort geluid.",
@@ -190,12 +200,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 6++++++++++",
+                "tekst": "Een muziekmachine heeft meer dan alleen een melodie…\n\nZonder ritme valt alles stil.\n\nGa naar de plek waar boem en pats elkaar afwisselen…\n\nDe Ritme interactive.",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel porcelaine borden zitten er in de piano van Jelle Mastenbroek?",
-                        "antwoord": "++++++++++ANTWOORD\nPLACEHOLDER++++++++++"
+                        "antwoord": "48",
+                        "hint": "dat er in dit museum een muziekmachine staat waarbij de klankbron gemaakt is van porcelein?"
                     }
                 ]
             }
@@ -206,9 +217,9 @@
 
             "naam": "Kleuren Carillon",
 
-            "type": "fysiek",
+            "type": "Meerkeuze",
 
-            "uitleg": "Hier in MUSIC kun je verschillende klankbronnen vinden.\n\nEén daarvan laat het carillon tot leven komen… maar welke?\n\nGebruik de kleurcode en speel het lied:",
+            "uitleg": "Ga naar het Carillon, waar je zelf een lied kunt spelen met bellen\n\nGebruik de kleurcode en speel het lied:",
 
             "antwoord": "Wilhelmus",
 
@@ -218,12 +229,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 8++++++++++",
+                "tekst": "Hier in MUSIC kun je verschillende klankbronnen vinden.\n\nEén daarvan laat het carillon tot leven komen… maar welke?",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel orgelpijpen heeft het grote kerkorgel in het museum?",
-                        "antwoord": "3700"
+                        "antwoord": "3700",
+                        "hint": "er heel veel verschillende orgelpijpen zijn? hout, metaal, kort, lang... allemaal hebben ze een andere klank"
                     }
                 ]
             }

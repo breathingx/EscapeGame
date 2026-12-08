@@ -16,7 +16,8 @@
                 "_bonus": [
                     {
                         "_vraag": "the bonus question",
-                        "_antwoord": "answer to the bonus question"
+                        "_antwoord": "answer to the bonus question",
+                        "_hint": "hint to the bonus question"
                     }
                 ]
             }
@@ -31,7 +32,9 @@
 
             "type": "scan",
 
-            "uitleg": "Elke muziekmachine heeft een programmadrager nodig. Op een programmadrager staat de muziek opgeslagen als een code.\n\nDankzij deze code weet de muziekmachine welke muziek hij moet spelen.\n\nIn de tentoonstelling kom je vijf verschillende soorten programmadragers tegen. Kun jij ze allemaal vinden?\n\nGebruik de blokken uit de koffer.\n\nMaak er ée'n grote kubus van en zorg ervoor dat alle plaatje van de programmadragers uit de tnetoonstelling aan de buitenkannt zichtbaar zijn.\n\nHeb je de juiste QR-code gevonden?\n\nScan dan de code.",
+            "uitleg": "Elke muziekmachine heeft een programmadrager nodig. Hierop staat de muziek opgeslagen als een code.\n\nIn de tentoonstelling vind je vijf verschillende programmadragers. Kun jij ze allemaal vinden?\n\nGebruik de blokken uit de koffer en maak één grote kubus. Zorg dat alle programmadragers aan de buitenkant zichtbaar zijn.
+
+Gevonden? Scan de juiste QR-code!",
 
             "antwoord": "teamtim",
 
@@ -41,12 +44,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 1++++++++++",
+                "tekst": "Ga naar het hoofdstuk PROGRAM in de tentoonstelling en zoek het groene spelstation van Team Programma. Daar wacht jullie eerste opdracht.",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel verschillende melodieën kunnen er op 1 cilinder worden genoteerd? ",
-                        "antwoord": "12"
+                        "antwoord": "12",
+                        "hint": "er op een cilinder meerdere melodieën genoteerd kunnen worden?"
                     }
                 ]
             }
@@ -59,7 +63,7 @@
 
             "type": "fysiek",
 
-            "uitleg": "Een orgelboek is een programmadraer. De gaatjes bepalen welke orgelpijpen gespeeld worden.\n\nKijk in de koffer en pak de pagina's van het orgelboek\n\nLeg de juiste pagina over de tekst. Er verschijnt een verborgen boodschap.\n\nKun jij de viercijferige code vinden?",
+            "uitleg": "Kijk in de koffer en pak de pagina's van het orgelboek\n\nLeg de juiste pagina over de tekst. Er verschijnt een verborgen boodschap.\n\nKun jij de viercijferige code vinden?",
 
             "invoerType": "blokken",
 
@@ -73,12 +77,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 2++++++++++",
+                "tekst": "Een orgelboek is een programmadrager. De gaatjes bepalen welke orgelpijpen gespeeld worden.",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel verschillende programmadragers zijn er te zien in deze tentoonstelling?",
-                        "antwoord": "5"
+                        "antwoord": "5",
+                        "hint": "+++++ HINT BONUS +++++"
                     }
                 ]
             }
@@ -91,23 +96,23 @@
 
             "type": "game:blockly",
 
-            "uitleg": "Een muziekmachine volgt een programma als een soort stappenplan.\n\nKun jij een stappenplan maken waarmee je onderweg muzieknoten verzamelt?\n\nBouw de juiste route met de beschikbare blokken.\n\nElk blok heeft een eigen functie. Sleep de blokken in de juiste volgorde om een stappenplan te maken. Klik daarna op 'Start' en controleer of het stappenplan werkt!",
+            "uitleg": "Bouw de juiste route met de beschikbare blokken.\n\nElk blok heeft een eigen functie. Sleep de blokken in de juiste volgorde om een stappenplan te maken. Klik daarna op 'Start' en controleer of het stappenplan werkt! ",
 
-            "antwoord": "PRO333",
+            "antwoord": "Met 1 muzieknoot kan je het spel winnen.   ",
 
             "hints": [
-                "Welke muzieknoten zijn makkelijk te pakken met een simpel herhalend stappenplan?",
-                "Probeer eerst de buitenste rand te pakken.",
-                "Vind als tweede een herhalend patroon om diagonaal de noten te pakken."
+                "Kijk goed naar het doel van de route.",
+                "Soms moet je een stap herhalen."
             ],
 
             "tussenPagina": {
-                "tekst": "Loop naar de Musicon, de programmeerbare muziekmachine.",
+                "tekst": "Een muziekmachine volgt een programma als een soort stappenplan. Kun jij een stappenplan maken waarmee je onderweg muzieknoten verzamelt?",
 
                 "bonus": [
                     {
                         "vraag": "Waarmee werd in het 'Musikalisches Würfelspiel' muziek gecomponeerd?",
-                        "antwoord": "dobbelstenen"
+                        "antwoord": "dobbelstenen",
+                        "hint": "Mozart componeren soms als een spelletje zag? Met een beetje geluk en toeval kon je zo een nieuw muziekstuk maken."
                     }
                 ]
             }
@@ -120,13 +125,13 @@
 
             "type": "fysiek",
 
-            "uitleg": "Nu ga je zelf een muziekmachine programeren.\n\nZet de pinnetjes precies zoals op de codekaart die je in de koffer vindt. Lukt het jou om de code te kraken?",
+            "uitleg": "Zo werkt het:\n\n1. Zet eerst alle pinnetjes naar beneden.\n2. Zet daarna alleen de pinnetjes omhoog die op de codekaart staan.\n3. Laat de Musicon spelen of draai hem met de hand van je af.\n4. Schrijf de nummers op van de instrumenten die je hoort, in de juiste volgorde.\n\n Kun jij de code kraken?",
 
             "invoerType": "blokken",
 
-            "aantalBlokken": 6,
+            "aantalBlokken": 15,
 
-            "antwoord": "PRO444",
+            "antwoord": "413254212435215",
 
             "hints": [
                 "Zet eerst alles op stil om goed te kunnen te luisteren. ",
@@ -134,17 +139,17 @@
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 4++++++++++",
+                "tekst": "Nu ga je zelf een muziekmachine programmeren.\n\nLoop naar de Musicon, de programmeerbare muziekmachine in de tentoonstelling. Zet de pinnetjes precies zoals op de codekaart die je in de koffer vindt.\n\nLukt het jou om de code te kraken?",
 
                 "bonus": [
                     {
                         "vraag": "Hoe heet de oudste programmadrager?",
-                        "antwoord": "Speeltrommel"
+                        "antwoord": "Speeltrommel",
+                        "hint": "de oudste programmadrager te vinden is in een kerktoren?"
                     }
                 ]
             }
         },
-
         {
             "nummer": "5",
 
@@ -157,17 +162,18 @@
             "antwoord": "PRO555",
 
             "hints": [
-                "++++++++++HINT 1\nPLACEHOLDER++++++++++",
-                "++++++++++HINT 2\nPLACEHOLDER++++++++++"
+                "Dit spel heeft geen hints.",
+                "Dit spel heeft geen hints."
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 5++++++++++",
+                "tekst": "Tijd voor een quiz!\n\nKies steeds WAAR (1) of NIET WAAR (0).\n\nSamen vormen de antwoorden een code.",
 
                 "bonus": [
                     {
                         "vraag": "Waarvoor staat de afkorting MIDI?",
-                        "antwoord": "Musical instrument digital interface"
+                        "antwoord": "Musical Instrument Digital Interface",
+                        "hint": "computers en muziekinstrumenten met elkaar kunnen communiceren via een eigen digitale muziektaal?"
                     }
                 ]
             }
@@ -180,26 +186,27 @@
 
             "type": "fysiek",
 
-            "uitleg": "Je hebt al verschillende programmadragers ontdekt: een boek, een rol, een cilinder...\n\nMaar er is er nóg één!\n\nZoek de drie draaischijven in de koffer.\n\nDraai de schijven tot ze same een woord vormen.\n\nDat woord geeft ook een geheime code.",
+            "uitleg": "Zoek de drie draaischijven in de koffer.\n\nDraai de schijven tot ze same een woord vormen.\n\nDat woord geeft ook een geheime code.",
 
             "invoerType": "blokken",
 
-            "aantalBlokken": 4,
+            "aantalBlokken": 3,
     
-            "antwoord": "9205",
+            "antwoord": "920",
 
             "hints": [
-                "Lees de museumteksten. In welk instrument vind je een metalen plaat?",
+                "Lees de museumteksten in PROGRAM goed. Welke muziekmachine gebruikt een metalen plaat als programmadrager?",
                 "Platenspeeldoos"
             ],
 
             "tussenPagina": {
-                "tekst": "Loop naar het componeerstation",
+                "tekst": "Je hebt al verschillende programmadragers ontdekt: een boek, een rol, een cilinder... Maar er is er nóg één!",
 
                 "bonus": [
                     {
                         "vraag": "Welk materiaal wordt gebruikt voor een orgelboek?",
-                        "antwoord": "karton"
+                        "antwoord": "Karton",
+                        "hint": "een orgelboek stevig en hufterproof moest zijn, omdat het vaak opnieuw werd gebruikt?"
                     }
                 ]
             }
@@ -208,26 +215,27 @@
         {
             "nummer": "7",
 
-            "naam": "Simon Says",
+            "naam": "Toon zegt",
 
             "type": "game:simonSays",
 
-            "uitleg": "Uitleg\n\nSimon Says",
+            "uitleg": "In dit spel testen we jullie geheugen. Zijn jullie net zo slim als de muziekmachines in het museum? Voer het programma uit en volg de instructies stap voor stap. Toon helpt jullie een beetje op weg",
 
-            "antwoord": "PRO888",
+            "antwoord": "Dit spel heeft geen antwoord",
 
             "hints": [
-                "Kijk goed naar de instrumenten en programmadragers in de vitrines.",
-                "Houd de plaatjes tegen het licht om verborgen details te ontdekken."
+                "Dit spel heeft geen hints.",
+                "Dit spel heeft geen hints."    
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 8++++++++++",
+                "tekst": "Een programma is een soort stappenplan. Het vertelt de machine stapsgewijs wat hij moet uitvoeren.",
 
                 "bonus": [
                     {
-                        "vraag": "Hoeveel orgelpijpen heeft het grote kerkorgel in het museum?",
-                        "antwoord": "3700"
+                        "vraag": "Hoe heette de eerste computerprogrammeur?",
+                        "antwoord": "Ada Lovelace",
+                        "hint": "de eerste computerprogrammeur een vrouw was?"
                     }
                 ]
             }
