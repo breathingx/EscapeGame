@@ -32,7 +32,7 @@
 
             "type": "scan",
 
-            "uitleg": "Gebruik de blokken uit de koffer.\n\nMaak er ée'n grote kubus van en zorg ervoor dat alle plaatje van de programmadragers uit de tnetoonstelling aan de buitenkannt zichtbaar zijn.\n\nHeb je de juiste QR-code gevonden?\n\nScan dan de code.",
+            "uitleg": "Elke muziekmachine heeft een programmadrager nodig. Hierop staat de muziek opgeslagen als een code.\n\nIn de tentoonstelling vind je vijf verschillende programmadragers. Kun jij ze allemaal vinden?\n\nGebruik de blokken uit de koffer en maak één grote kubus. Zorg dat alle programmadragers aan de buitenkant zichtbaar zijn.\n\nGevonden? Scan de juiste QR-code!",
 
             "antwoord": "teamtim",
 
@@ -42,13 +42,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "Elke muziekmachine heeft een programmadrager nodig. Op een programmadrager staat de muziek opgeslagen als een code.\n\nDankzij deze code weet de muziekmachine welke muziek hij moet spelen.\n\nIn de tentoonstelling kom je vijf verschillende soorten programmadragers tegen. Kun jij ze allemaal vinden?",
+                "tekst": "Ga naar het hoofdstuk PROGRAM in de tentoonstelling en zoek het groene spelstation van Team Programma. Daar wacht jullie eerste opdracht.",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel verschillende melodieën kunnen er op 1 cilinder worden genoteerd? ",
                         "antwoord": "12",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "er op een cilinder meerdere melodieën genoteerd kunnen worden?"
                     }
                 ]
             }
@@ -110,7 +110,7 @@
                     {
                         "vraag": "Waarmee werd in het 'Musikalisches Würfelspiel' muziek gecomponeerd?",
                         "antwoord": "dobbelstenen",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "Mozart componeren soms als een spelletje zag? Met een beetje geluk en toeval kon je zo een nieuw muziekstuk maken."
                     }
                 ]
             }
@@ -127,9 +127,9 @@
 
             "invoerType": "blokken",
 
-            "aantalBlokken": 6,
+            "aantalBlokken": 15,
 
-            "antwoord": "PRO444",
+            "antwoord": "413254212435215",
 
             "hints": [
                 "Zet eerst alles op stil om goed te kunnen te luisteren. ",
@@ -143,7 +143,7 @@
                     {
                         "vraag": "Hoe heet de oudste programmadrager?",
                         "antwoord": "Speeltrommel",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "de oudste programmadrager te vinden is in een kerktoren?"
                     }
                 ]
             }
@@ -171,7 +171,7 @@
                     {
                         "vraag": "Waarvoor staat de afkorting MIDI?",
                         "antwoord": "Musical Instrument Digital Interface",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "computers en muziekinstrumenten met elkaar kunnen communiceren via een eigen digitale muziektaal?"
                     }
                 ]
             }
@@ -204,7 +204,7 @@
                     {
                         "vraag": "Welk materiaal wordt gebruikt voor een orgelboek?",
                         "antwoord": "Karton",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "een orgelboek stevig en hufterproof moest zijn, omdat het vaak opnieuw werd gebruikt?"
                     }
                 ]
             }
@@ -217,7 +217,7 @@
 
             "type": "game:simonSays",
 
-            "uitleg": "Uitleg\n\nSimon Says",
+            "uitleg": "In dit spel testen we jullie geheugen. Zijn jullie net zo slim als de muziekmachines in het museum? Voer het programma uit en volg de instructies stap voor stap. Toon helpt jullie een beetje op weg",
 
             "antwoord": "Dit spel heeft geen antwoord",
 
@@ -227,13 +227,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "Uitleg mist",
+                "tekst": "Een programma is een soort stappenplan. Het vertelt de machine stapsgewijs wat hij moet uitvoeren.",
 
                 "bonus": [
                     {
-                        "vraag": "Hoeveel orgelpijpen heeft het grote kerkorgel in het museum?",
-                        "antwoord": "3700",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "vraag": "Hoe heette de eerste computerprogrammeur?",
+                        "antwoord": "Ada Lovelace",
+                        "hint": "de eerste computerprogrammeur een vrouw was?"
                     }
                 ]
             }

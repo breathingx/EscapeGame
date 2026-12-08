@@ -32,25 +32,25 @@
 
             "type": "fysiek",
 
-            "uitleg": "Open de koffer. In de koffer vind je drie tandwielen. Hiermee kun je een geheime boodschap ontcijferen en kom je dichterbij het verdwenen mechaniek van het gestolen collectiestuk.\n\nHeb jij de boodschap al ontcijfert? Vul in:",
+            "uitleg": "Open de koffer en ga op zoek naar opdracht 1. In de koffer vinden jullie drie tandwielen. Met deze tandwielen kunnen jullie een geheime boodschap ontcijferen die de dief heeft achtergelaten.\n\nLukt het jullie om de aanwijzing te kraken en een stap dichter bij het verdwenen mechaniek van het gestolen collectiestuk te komen?\n\nVul in:",
             
             "invoerType": "double",
 
-            "antwoord": "AAN111-AAN111",
+            "antwoord": "8136207-hefboom",
 
             "hints": [
-                "De startcode is de volgorde waarin je de tandwielen moet plaatsen.",
-                "Het startwoord bestaat uit de letters van de startpositie (pijltjes)."
+                "Draai het linker tandwiel stapsgewijs, zodat de letters bij de pijl het woord MACHINE vormen",
+                "Vul in het eerste invulveld de cijfercode in en in het tweede invulveld het ontcijferde woord"
             ],
 
             "tussenPagina": {
-                "tekst": "++++++++++Ga naar...\nPLACEHOLDER 1++++++++++",
+                "tekst": "Ga naar het hoofdstuk MACHINES in de tentoonstelling en zoek het blauwe spelstation van Team Aandrijving. Daar wacht jullie eerste opdracht.",
 
                 "bonus": [
                     {
                         "vraag": "Mechaniek = __ __ + ____",
                         "antwoord": "beweegbare delen + verbinding",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "een mechaniek pas werkt als de beweegbare onderdelen met elkaar verbonden zijn?"
                     }
                 ]
             }
@@ -63,7 +63,7 @@
 
             "type": "game",
 
-            "uitleg": "Zonder het te weten gebruik je dagelijks best veel techniek! Maar... weet je ook hoe het werkt?\n\nZijn deze stellingen 'true or false'?",
+            "uitleg": "Zijn deze stellingen 'true or false'?",
 
             "antwoord": "AAN222",
 
@@ -73,13 +73,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "Zonder het te weten gebruik je dagelijks best veel techniek! Maar... weet je ook hoe het werkt?\n\nZijn deze stellingen ‘true or false’?",
+                "tekst": "Zonder het te weten gebruik je dagelijks best veel techniek! Maar... weet je ook hoe het werkt??",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel collectiestukken kun jij vinden waarin een krukas zit?",
                         "antwoord": "6",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "alle muziekmachines in Museum Speelklok live muziek kunnen spelen dankzij slimme mechanische techniek?"
                     }
                 ]
             }
@@ -92,13 +92,13 @@
 
             "type": "fysiek",
 
-            "uitleg": "Kijk in de koffer.\n\nKun jij voorspellen hoe de tandwielen zullen draaien?",
+            "uitleg": "In de koffer vinden jullie 4 tandwielreeksen.\n\nBestudeer elke reeks en voorspel de draairichting van het laatste tandwiel.\n\nLinks = 0 Rechts = 1\n\nZet jullie antwoorden om in een code en voer deze in.",
 
             "invoerType": "blokken",
 
-            "aantalBlokken": 6,
+            "aantalBlokken": 4,
 
-            "antwoord": "AAN333",
+            "antwoord": "0000",
 
             "hints": [
                 "Twee tandwielen die elkaar raken draaien altijd de tegenovergestelde richting.",
@@ -106,13 +106,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "Je hebt al gezien dat tandwielen beweging kunnen overbrengen, maar wist je ook dat de grootte van een tandwiel invloed heeft op hoe snel die beweging wordt doorgegeven?",
+                "tekst": "Voordat de dief terugkomt, moeten jullie leren denken als een uitvinder. Jullie hebben al gezien hoe tandwielen elkaar in beweging zetten, maar kunnen jullie ook voorspellen welke kant ze op draaien?\n\nAlleen als jullie begrijpen hoe het verdwenen mechaniek werkte, kunnen jullie de geheime code kraken.",
 
                 "bonus": [
                     {
                         "vraag": "Wat wordt in de museumcollectie gebruikt als vervanging voor spierkracht?",
                         "antwoord": "elektriciteit",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "veel machines vroeger met spierkracht werkten? Tegenwoordig neemt vaak een onzichtbare kracht het werk over: die komt uit het stopcontact!"
                     }
                 ]
             }
@@ -125,13 +125,13 @@
 
             "type": "fysiek",
 
-            "uitleg": "Zoek naar de juiste onderdelen voor... Overbrengingen",
+            "uitleg": "Kunnen jullie ontdekken in welke volgorde de onderdelen elkaar in beweging zetten?\n\nLeg de onderdelen uit de koffer in de juiste volgorde, van eerste tot laatste beweging. Elk onderdeel heeft een eigen cijfer.\n\nVormen jullie met die cijfers de juiste code?",
 
             "invoerType": "blokken",
 
-            "aantalBlokken": 6,
+            "aantalBlokken": 5,
 
-            "antwoord": "AAN444",
+            "antwoord": "62541",
 
             "hints": [
                 "Volg de beweging vanaf het punt waar de energie begint.",
@@ -139,13 +139,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "Machines bestaan uit verschillende onderdelen. Het ene onderdeel geeft de beweging door aan het volgende onderdeel.\n\nKunnen jullie zien in welke volgorde dit gebeurt? En welke onderdelen worden gebruikt om de beweging door te geven?",
+                "tekst": "Machines werken doordat verschillende onderdelen samenwerken. De beweging van het ene onderdeel wordt doorgegeven aan het volgende onderdeel.\n\nGa opzoek naar het techniekmodel 'Overbrengingen' in de tentoonstelling. Ontdek hoe hij werkt en zoek daarna in de koffer de onderdelen die je ziet.",
 
                 "bonus": [
                     {
                         "vraag": "Noem vier voorbeelden van manieren waarmee energie kan worden opgeslagen in een muziekmachine",
                         "antwoord": "Gewicht, Veer, Lucht, Electriciteit",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "een muziekmachine energie nodig heeft om te kunnen spelen?"
                     }
                 ]
             }
@@ -154,27 +154,27 @@
         {
             "nummer": "5",
 
-            "naam": "Geen techniek, geen beweging!",
+            "naam": "Hefboomgame",
 
             "type": "game",
 
-            "uitleg": "Geen uitleg beschikbaar",
+            "uitleg": "Gebruik de hefboom om de muzieknoten te raken.\n\nExperimenteer met de hoek en de kracht van de hefboom. Kunnen jullie alle noten raken?",
 
             "antwoord": "AAN555",
 
             "hints": [
-                "++++++++++HINT 1\nPLACEHOLDER++++++++++",
-                "++++++++++HINT 2\nPLACEHOLDER++++++++++"
+                "Een kleine verandering van de hoek kan ervoor zorgen dat je een heel andere noot raakt",
+                "Kom je niet ver genoeg? Gebruik dan wat meer kracht. Schiet je voorbij de noot? Probeer het nog eens met minder kracht."
             ],
 
             "tussenPagina": {
-                "tekst": "Zonder mechanische techniek geen beweging!\n\nExperimenteer en ontdek wat techniek voor jou kan doen en wat jij met techniek kan doen.",
+                "tekst": "we gebruiken elke dag hefbomen, vaak zonder het door te hebben. Denk aan een deurklink, een schaar of een fietsrem.\n\nMet een hefboom kun je kracht vergroten en beweging sturen. Ontdek hoe krachtig een hefboom kan zijn!",
 
                 "bonus": [
                     {
                         "vraag": "Uit hoeveel onderdelen bestaat het techniekmodel “overbrengingen”?",
-                        "antwoord": "++++++++++ANTWOORD\nPLACEHOLDER++++++++++",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "antwoord": "7",
+                        "hint": "een mechaniek bestaat uit verschillende onderdelen?"
                     }
                 ]
             }
@@ -187,27 +187,27 @@
 
             "type": "fysiek",
 
-            "uitleg": "De code om verder te gaan zit verstopt in de collectiestukken.\n\nKun jij de code vinden?",
+            "uitleg": "De code om verder te gaan zit verstopt in mechanieken van onze collectiestukken.\n\nKun jij de code vinden?",
 
             "invoerType": "blokken",
 
-            "aantalBlokken": 6,
+            "aantalBlokken": 3,
 
-            "antwoord": "AAN666",
+            "antwoord": "481",
 
             "hints": [
                 "Gebruik de lamp",
-                "In het mechaniek zitten letters verstopt"
+                "In het mechaniek zitten cijfers verstopt"
             ],
 
             "tussenPagina": {
-                "tekst": "In dit museum zie je vooral de mooie buitenkant van een muziekmachine. De dief dacht ook dat die het belangrijkst was. Maar het binnenwerk zit verstopt en is misschien wel belangrijker, want zonder dat werkt de muziekmachine niet.\n\nKijk in de koffer.",
+                "tekst": "In dit museum zie je vooral de mooie buitenkant van een muziekmachine. De dief dacht dat die het belangrijkst was. Maar het binnenwerk zit verstopt en is misschien wel belangrijker, want zonder dat werkt de muziekmachine niet.\n\nKijk in de koffer.",
 
                 "bonus": [
                     {
                         "vraag": "Welke vorm van aandrijving gebruikt een draaiorgel?",
                         "antwoord": "Spierkracht",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "een orgelman vroeger heel sterk moest zijn? Hij draaide het orgel met zijn eigen kracht, terwijl veel draaiorgels tegenwoordig een elektrische motor hebben"
                     }
                 ]
             }
@@ -222,7 +222,7 @@
 
             "uitleg": "Herken jij de bewegingen die nodig zijn om een instrument te bespelen?\n\nWanneer gebruiken we deze bewegingen nog meer?\n\nKijk in de koffer en los de puzzel op.",
 
-            "antwoord": "AAN777",
+            "antwoord": "Tandwiel",
 
             "hints": [
                 "Kijk goed rond in de tentoonstelling. Daar vind je hoe deze bewegingen worden benoemd. Dat kan je op weg helpen.",
@@ -236,7 +236,7 @@
                     {
                         "vraag": "Maak af:\nMet een hefboom ben je....",
                         "antwoord": "Sterker dan jezelf",
-                        "hint": "+++++ HINT BONUS +++++"
+                        "hint": "een hefboom je kan helpen om met dezelfde kracht meer voor elkaar te krijgen? Denk bijvoorbeeld aan het optillen van iets zwaars."
                     }
                 ]
             }

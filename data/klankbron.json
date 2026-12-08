@@ -32,13 +32,13 @@
 
             "type": "fysiek",
 
-            "uitleg": "Zoek in de ruimte naar een ladder en zoek in de koffer naar een xylofoon met\n'Opdracht 1'\n\nKun jij dit omzetten in cijfers?\n\nTIFALASOL",
+            "uitleg": "Om de klankbron van de muziekmachine terug te vinden hebben jullie eerst wat muzikale kennis nodig.\n\nWe beginnen bij de basis...\n\nZoek in de ruimte naar een ladder en zoek in de koffer naar een xylofoon met 'Opdracht 1'\n\nKun jij dit omzetten in cijfers?\n\nTIFALASOL",
 
             "invoerType": "blokken",
 
-            "aantalBlokken": 6,
+            "aantalBlokken": 5,
 
-            "antwoord": "KLA111",
+            "antwoord": "62541",
 
             "hints": [
                 "De letters op de xylofoon en de ladder betekenen niet hetzelfde… maar horen wel bij elkaar.",
@@ -46,13 +46,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "Om de klankbron van de muziekmachine terug te vinden hebben jullie eerst wat muzikale kennis nodig.\n\nWe beginnen bij de basis...",
+                "tekst": "Ga naar het hoofdstuk MUSIC in de tentoonstelling en zoek het oranje spelstation van Team Klankbron. Daar wacht jullie eerste opdracht.",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel theepotten heb je geteld in de tentoonstelling?",
-                        "antwoord": "++++++++++ANTWOORD\nPLACEHOLDER++++++++++",
-                        "hint": "+++++ HINT BONUS 1 +++++"
+                        "antwoord": "24",
+                        "hint": "hedendaagse kunstenaars ook nog muziekmachines maken? In de tentoonstelling vind je bijvoorbeeld het werk van Jelle Mastenbroek"
                     }
                 ]
             }
@@ -62,7 +62,7 @@
         {
             "nummer": "2",
 
-            "naam": "De voice of speelklok",
+            "naam": "De Voice of Speelklok",
 
             "type": "game",
 
@@ -82,7 +82,7 @@
                     {
                         "vraag": "Hoeveel kilo weegt de grootste klok in de Domtoren?",
                         "antwoord": "8227",
-                        "hint": "+++++ HINT BONUS 2 +++++"
+                        "hint": "een grote kerkklok duizenden kilo's kan wegen? Hoe groter de klok, hoe luider hij klinkt."
                     }
                 ]
             }
@@ -100,8 +100,8 @@
             "antwoord": "KLA333",
 
             "hints": [
-                "++++++++++HINT 1\nPLACEHOLDER++++++++++",
-                "++++++++++HINT 2\nPLACEHOLDER++++++++++"
+                "De geluiden die hoort zijn allemaal te vinden in de tentoonstelling",
+                "Soms komen de geluiden uit echte instrumenten, maar soms ook uit alledaagse objecten..."
             ],
 
             "tussenPagina": {
@@ -111,7 +111,7 @@
                     {
                         "vraag": "Welk instrument vindt zijn oorsprong in Australië?",
                         "antwoord": "digeridoo",
-                        "hint": "+++++ HINT BONUS 3 +++++"
+                        "hint": "mensen over de hele wereld muziek maken met hun eigen instrumenten? Sommige instrumenten zijn zelfs typisch voor één land."
                     }
                 ]
             }
@@ -144,7 +144,7 @@
                     {
                         "vraag": "Vul in:\nRitme = __________ + __________ + ___________",
                         "antwoord": "maatsoort + accent + tempo",
-                        "hint": "+++++ HINT BONUS 4+++++"
+                        "hint": "ritme niet alleen gaat over hoe snel muziek klinkt?"
                     }
                 ]
             }
@@ -177,7 +177,7 @@
                     {
                         "vraag": "Hoe noem je de bekendste toonladder in het Westen?",
                         "antwoord": "diatonische toonladder",
-                        "hint": "+++++ HINT BONUS 5 +++++"
+                        "hint": "de meeste bekende westerse liedjes gebruikmaken van een toonladder met zeven verschillende tonen?"
                     }
                 ]
             }
@@ -190,7 +190,7 @@
 
             "type": "fysiek",
 
-            "uitleg": "Op de console staan 3 blauwe knoppen\n\n(links → rechts).\n\nElke knop hoort bij een voorbeeld fragment.\n\nLuister goed en tel:",
+            "uitleg": "Op de console staan 3 blauwe knoppen\n\nElke knop hoort bij een voorbeeld fragment.\n\nLuister naar de fragmenten onder alle 3 de knoppen(links → rechts).\n\n. Tel wat je hoort!",
 
             "antwoord": "5-6-3",
 
@@ -205,8 +205,8 @@
                 "bonus": [
                     {
                         "vraag": "Hoeveel porcelaine borden zitten er in de piano van Jelle Mastenbroek?",
-                        "antwoord": "++++++++++ANTWOORD\nPLACEHOLDER++++++++++",
-                        "hint": "+++++ HINT BONUS 6 +++++"
+                        "antwoord": "48",
+                        "hint": "dat er in dit museum een muziekmachine staat waarbij de klankbron gemaakt is van porcelein?"
                     }
                 ]
             }
@@ -219,7 +219,7 @@
 
             "type": "Meerkeuze",
 
-            "uitleg": "Hier in MUSIC kun je verschillende klankbronnen vinden.\n\nEén daarvan laat het carillon tot leven komen… maar welke?\n\nGebruik de kleurcode en speel het lied:",
+            "uitleg": "Ga naar het Carillon, waar je zelf een lied kunt spelen met bellen\n\nGebruik de kleurcode en speel het lied:",
 
             "antwoord": "Wilhelmus",
 
@@ -229,13 +229,13 @@
             ],
 
             "tussenPagina": {
-                "tekst": "Tekst mist",
+                "tekst": "Hier in MUSIC kun je verschillende klankbronnen vinden.\n\nEén daarvan laat het carillon tot leven komen… maar welke?",
 
                 "bonus": [
                     {
                         "vraag": "Hoeveel orgelpijpen heeft het grote kerkorgel in het museum?",
                         "antwoord": "3700",
-                        "hint": "+++++ HINT BONUS 7 +++++"
+                        "hint": "er heel veel verschillende orgelpijpen zijn? hout, metaal, kort, lang... allemaal hebben ze een andere klank"
                     }
                 ]
             }
