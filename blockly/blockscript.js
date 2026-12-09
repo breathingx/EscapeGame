@@ -408,42 +408,30 @@ function endGameBlockly(bestscore=bestBlocklyScore) {
     }
 }
 
-// overwrites scoring function with blockly score and moves to next screen.
+let blocklySubmitted = false;
+
 function submitBlocklyScore() {
-    if (localStorage.getItem("blockly_done") !== "true") {
-        localStorage.setItem("blockly_done", "true");
- 
-        window.blockly_punten = bestBlocklyScore;
+    if (blocklySubmitted) return;   // ignore double taps
+    blocklySubmitted = true;
 
-        if(typeof score !== 'undefined') {
-            score += bestBlocklyScore;
-            localStorage.setItem("score", score);
-            if (document.getElementById("scoreDisplay")) {
-                document.getElementById("scoreDisplay").textContent = String(score).padStart(5, '0');
-            }
+    window.blockly_punten = bestBlocklyScore;
 
-            correcteAntwoorden++;
-            localStorage.setItem("correct", correcteAntwoorden);
-            if (typeof updateProgressBar === "function") {
-                updateProgressBar();
-            }
+    if (typeof score !== 'undefined') {
+        score += bestBlocklyScore;
+        localStorage.setItem("score", score);
+        if (document.getElementById("scoreDisplay")) {
+            document.getElementById("scoreDisplay").textContent = String(score).padStart(5, '0');
+        }
+
+        correcteAntwoorden++;
+        localStorage.setItem("correct", correcteAntwoorden);
+        if (typeof updateProgressBar === "function") {
+          updateProgressBar();
         }
     }
 
-    // Move to the next screen
-    if (typeof huidigeOpdracht !== 'undefined' && huidigeOpdracht < 5) {
-        if (typeof toonTussenPagina === "function") toonTussenPagina();
-    } else {
-        if (typeof volgendeOpdracht === "function") volgendeOpdracht();
+    if (typeof volgendeOpdracht === "function") {
+        antwoordIsCorrect = true;
+        volgendeOpdracht();
     }
 }
-
-// Catches the case where the player has already completed the game and returns to the page, forcing the next page.
-if (localStorage.getItem("blockly_done") === "true") {
-  if (typeof huidigeOpdracht !== 'undefined' && huidigeOpdracht < 5) {
-      if (typeof toonTussenPagina === "function") toonTussenPagina();
-  } else {
-      if (typeof volgendeOpdracht === "function") volgendeOpdracht();
-  }
-}
-
