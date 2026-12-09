@@ -624,6 +624,8 @@ function laadOpdracht() {
     gebruikteHints = [];
 
     // restore the default template layout
+    const uitlegWrapper = document.getElementById("uitlegWrapper");
+    if (uitlegWrapper) uitlegWrapper.style.minHeight = "";
     document.getElementById("uitlegBlok").style.display = "block";
     document.getElementById("codeInputContainer1").style.display = "flex";
     document.getElementById("codeInputContainer2").style.display = "none";
@@ -1382,6 +1384,10 @@ window.handleQRCode = function(qrData) {
 // loads the correct minigame for this team
 function laadopdrachtKlankbron() {
     switch (huidigeOpdracht) {
+        case 2:
+            soundMatchGame();
+            break;
+
         case 5:
             laadPatsBoemOpdracht();
             break;
@@ -1406,7 +1412,70 @@ function laadopdrachtKlankbron() {
 
 
 // ============ KLANKBRON MINI-GAMES ============== \\
+// loads the SoundMatch minigame
+function soundMatchGame() {
 
+    // hide the default controls, the minigame has its own button
+    document.getElementById("codeInputContainer1").style.display = "none";
+    document.getElementById("actieBtn").style.display = "none";
+    document.getElementById("hintContainer").style.display = "none";
+
+    const uitlegWrapper = document.getElementById("uitlegWrapper");
+    if (uitlegWrapper) uitlegWrapper.style.minHeight = "0"; // make room for the game
+
+    document.getElementById("uitlegTekst").textContent =
+        gameData[team].opdrachten[huidigeOpdracht].uitleg;
+
+    const extraContent = document.getElementById("extraContent");
+
+    fetch("soundmatch/soundmatch.html")
+        .then(res => res.text())
+        .then(html => {
+            extraContent.innerHTML = `<div class="fullscreen-content">${html}</div>`;
+
+            laadMinigameUitleg(); // same instruction overlay as the other minigames
+
+            // start once CSS is loaded (so measurements are correct),
+            // load the script only the first time
+            const start = () => {
+                if (typeof window.initSoundMatch === "function") {
+                    window.initSoundMatch();
+                    return;
+                }
+                const script = document.createElement("script");
+                script.src = "soundmatch/soundmatch.js";
+                script.onload = () => window.initSoundMatch();
+                document.body.appendChild(script);
+            };
+
+            if (document.getElementById("soundMatchCSS")) {
+                start();
+                return;
+            }
+
+            const link = document.createElement("link");
+            link.id = "soundMatchCSS";
+            link.rel = "stylesheet";
+            link.href = "soundmatch/soundmatch.css";
+            link.onload = start;
+            link.onerror = start;
+            document.head.appendChild(link);
+        });
+}
+
+// called by soundmatch.js when all rounds are done: 2 points per correct instrument (max 10)
+window.soundMatchKlaar = function(punten) {
+    score += punten;
+    localStorage.setItem("score", score);
+    document.getElementById("scoreDisplay").textContent = String(score).padStart(5, '0');
+
+    correcteAntwoorden++;
+    localStorage.setItem("correct", correcteAntwoorden);
+    updateProgressBar();
+
+    antwoordIsCorrect = true;
+    verwerkActie(); // goes to the transition page / next exercise
+};
 
 // Loads the elements necessary for the Truth Lie minigame. Elements from the standard template will be hidden.
 function inladenTruthLieElementen() {
