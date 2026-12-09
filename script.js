@@ -1387,6 +1387,10 @@ function laadopdrachtKlankbron() {
         case 2:
             soundMatchGame();
             break;
+        
+        case 3:
+            FruitEnNoten();
+            break;
 
         case 5:
             laadPatsBoemOpdracht();
@@ -1476,6 +1480,57 @@ window.soundMatchKlaar = function(punten) {
     antwoordIsCorrect = true;
     verwerkActie(); // goes to the transition page / next exercise
 };
+
+
+// Fruiten en noten
+function FruitEnNoten() {
+
+    document.getElementById("uitlegTekst").textContent = gameData[team].opdrachten[huidigeOpdracht].uitleg;
+
+    const extraContent = document.getElementById("extraContent");
+
+    // hier moet de audio nog komen
+    const audioBestand = "";
+
+    extraContent.innerHTML = `
+        <div class="audio-opdracht">
+            <button 
+                id="audioPlayBtn" 
+                class="audio-play-btn"
+                type="button"
+                disabled
+            >
+                ▶ Play
+            </button>
+
+            <audio id="audioFragment" preload="none">
+                <source src="${audioBestand}" type="audio/mpeg">
+                Je browser ondersteunt geen audio.
+            </audio>
+        </div>
+    `;
+
+    const audio = document.getElementById("audioFragment");
+    const playBtn = document.getElementById("audioPlayBtn");
+
+    if (audioBestand) {playBtn.disabled = false};
+
+    playBtn.addEventListener("click", () => {
+
+        if (audio.paused) {
+            audio.play();
+            playBtn.textContent = "⏸ Pauzeer audio";
+        } else {
+            audio.pause();
+            playBtn.textContent = "▶ Speel audiofragment";
+        }
+
+    });
+
+    audio.addEventListener("ended", () => {
+        playBtn.textContent = "▶ Play";
+    });
+}
 
 // Loads the elements necessary for the Truth Lie minigame. Elements from the standard template will be hidden.
 function inladenTruthLieElementen() {

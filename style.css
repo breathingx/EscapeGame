@@ -1369,3 +1369,36 @@ body.team-klankbron .hud-mask { background-color: #ff6800; }
 .vimeo-play-btn.is-hidden {
     display: none;
 }
+
+
+
+/* ================================================= */
+/* ================= FruitEnNoten ================== */
+/* ================================================= */
+
+.audio-opdracht {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto;
+}
+
+.audio-play-btn {
+    padding: 14px 28px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.audio-play-btn:hover:not(:disabled) {
+    transform: scale(1.05);
+}
+
+.audio-play-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
