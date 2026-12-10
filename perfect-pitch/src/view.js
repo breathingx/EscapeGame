@@ -54,7 +54,7 @@ export class View {
       this.message.innerText = `🎵 ${gate.label}`;
     } else {
       //Reveals the winning text at game over
-      this.message.innerText = 'Gefeliciteerd! De code is ABCDEF';
+      this.message.innerText = 'Gefeliciteerd! De klik op de knop onderaan om verder te gaan!';
     }
   }
 

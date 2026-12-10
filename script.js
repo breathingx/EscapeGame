@@ -689,6 +689,9 @@ function laadOpdracht() {
 
     // loading mini-game content from pitch perfect
     if (team === "klankbron" && huidigeOpdracht === 1) {
+        // dont show answer input field
+        document.getElementById("codeInputContainer1").style.display = "none";
+        document.getElementById("actieBtn").style.display = "none";
 
         fetch("perfect-pitch/toonladder.html")
             .then(res => res.text())
