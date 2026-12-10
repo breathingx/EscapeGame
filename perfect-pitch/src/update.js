@@ -42,6 +42,14 @@ function checkBallGateCollision(state) {
   //If the ball fits, update the game state
   if (doesBallFitInHole || CHEATING_ENABLED) {
     state.currentGate++;
+
+  if (state.currentGate === 1) {
+    const actieBtn = document.getElementById("actieBtn");
+    antwoordIsCorrect = true;
+    actieBtn.style.display = "block";
+    actieBtn.textContent = "Ga verder";
+
+  }
   //If no gates are left, finish the game
     if (state.currentGate >= gates.length) {
       state.gameOverTimer = 0;
