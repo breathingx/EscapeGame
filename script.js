@@ -446,6 +446,7 @@ function laadAntwoordInvoer(opdracht) {
 
     // Blokken-invoer
     const aantalBlokken = opdracht.aantalBlokken || 1;
+    const isNumeriek = /^\d+$/.test((opdracht.antwoord || "").trim());
 
     // Geef het aantal blokken door aan de CSS
     container1.style.setProperty("--aantal-blokken", aantalBlokken);
@@ -456,7 +457,12 @@ function laadAntwoordInvoer(opdracht) {
         input.classList.add("antwoordBlok");
         input.maxLength = 1;
         input.autocomplete = "off";
-
+        
+        if (isNumeriek) {
+            input.inputMode = "numeric";
+            input.pattern = "[0-9]*";
+        }
+        
         input.addEventListener("input", (e) => {
             e.target.value = e.target.value.toUpperCase();
             if (e.target.value && i < aantalBlokken - 1) {
