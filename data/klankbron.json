@@ -124,13 +124,13 @@
 
             "type": "game",
 
-            "uitleg": "Luister naar het audiofragment en ontrafel de driecijferige code. Met een zes, een acht, en een vier.",
+            "uitleg": "Luister naar het audiofragment en ontrafel de driecijferige code.",
 
             "invoerType": "blokken",
 
             "aantalBlokken": 3,
 
-            "antwoord": "684",
+            "antwoord": "136",
 
             "hints": [
                 "Je hoeft niet exact dezelfde fruitcombinatie te draaien. Luister vooral naar de instrumenten, het ritme en de sfeer om te herkennen welk nummer bij welk fruit past.",

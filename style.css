@@ -1384,11 +1384,11 @@ body.team-klankbron .hud-mask { background-color: #ff6800; }
 }
 
 .audio-play-btn {
-    padding: 14px 28px;
-    border: none;
+    width: 20vw;
+    height: 10vw;
     background-color: black;
     color: white;
-    font-size: 18px;
+    font-size: 22px;
     font-weight: bold;
     cursor: pointer;
     transition: 0.2s ease;

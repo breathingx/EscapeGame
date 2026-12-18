@@ -652,6 +652,12 @@ function laadOpdracht() {
         laadMeerkeuzeVraag(huidigeOpdrachtData);
     }
 
+    // QR-scanner: standaard invoerveld en controleknop verbergen
+    if (team === "programma" && huidigeOpdracht === 0) {
+        document.getElementById("codeInputContainer1").style.display = "none";
+        document.getElementById("actieBtn").style.display = "none";
+    }
+
     // reset action button state
     const actieBtn = document.getElementById("actieBtn");
     actieBtn.textContent = "Controleer";
@@ -1138,6 +1144,10 @@ function laadOpdrachtProgramma() {
             blockly();
             break;
 
+        case 3:
+            AudioOpdracht();
+            break;
+
         case 4:
             inladenTruthLieElementen();
             break;
@@ -1392,7 +1402,7 @@ function laadopdrachtKlankbron() {
             break;
         
         case 3:
-            FruitEnNoten();
+            AudioOpdracht();
             break;
 
         case 5:
@@ -1485,15 +1495,24 @@ window.soundMatchKlaar = function(punten) {
 };
 
 
-// Fruiten en noten
-function FruitEnNoten() {
+// Fruiten en noten + programma audio opdracht
+function AudioOpdracht() {
 
     document.getElementById("uitlegTekst").textContent = gameData[team].opdrachten[huidigeOpdracht].uitleg;
 
     const extraContent = document.getElementById("extraContent");
 
-    // hier moet de audio nog komen
-    const audioBestand = "";
+    let audioBestand = "";
+
+    if (team === "klankbron") {
+        audioBestand = "Fruit en Noten - 136 code.mp3";
+    }
+
+    else if (team === "programma") {
+        // hier moet nog audio komen
+        audioBestand = "";
+    }
+
 
     extraContent.innerHTML = `
         <div class="audio-opdracht">
