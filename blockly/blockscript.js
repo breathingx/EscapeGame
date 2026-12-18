@@ -314,12 +314,12 @@ function initBlockly() {
   }
 
   blocklyDiv.innerHTML = '';
-  workspace = Blockly.inject('blocklyDiv', {
+  const workspace = Blockly.inject('blocklyDiv', {
     toolbox: toolboxElement,
     trashcan: true,
     horizontalLayout: true, 
     toolboxPosition: 'start',
-    scrollbars: true,
+    scrollbars: false,
     renderer: 'geras' 
   });
   const workspaceBlocksElement = document.getElementById('workspaceBlocks');
