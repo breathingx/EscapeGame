@@ -446,82 +446,35 @@ function laadAntwoordInvoer(opdracht) {
 
     // Blokken-invoer
     const aantalBlokken = opdracht.aantalBlokken || 1;
-    const isNumeriek = /^\d+$/.test((opdracht.antwoord || "").trim());
 
+    // Geef het aantal blokken door aan de CSS
     container1.style.setProperty("--aantal-blokken", aantalBlokken);
-    container1.style.position = "relative";
 
-    const hiddenInput = document.createElement("input");
-    hiddenInput.type = "text";
-    hiddenInput.id = "blokkenInput";
-    hiddenInput.maxLength = aantalBlokken;
-    hiddenInput.autocomplete = "off";
-    hiddenInput.spellcheck = false;
-
-    if (isNumeriek) {
-        hiddenInput.inputMode = "numeric";
-        hiddenInput.pattern = "[0-9]*";
-    }
-
-    Object.assign(hiddenInput.style, {
-        position: "absolute",
-        inset: "0",
-        width: "100%",
-        height: "100%",
-        opacity: "0",
-        zIndex: "2",
-        fontSize: "16px"
-    });
-
-    const blokken = [];
     for (let i = 0; i < aantalBlokken; i++) {
-        const blok = document.createElement("div");
-        blok.classList.add("antwoordBlok");
-        blok.style.pointerEvents = "none";
-        container1.appendChild(blok);
-        blokken.push(blok);
-    }
+        const input = document.createElement("input");
+        input.type = "text";
+        input.classList.add("antwoordBlok");
+        input.maxLength = 1;
+        input.autocomplete = "off";
 
-    const updateBlokkenWeergave = () => {
-        hiddenInput.value = hiddenInput.value.toUpperCase();
-        const chars = hiddenInput.value.split("");
-        blokken.forEach((blok, i) => {
-            blok.textContent = chars[i] || "";
+        input.addEventListener("input", (e) => {
+            e.target.value = e.target.value.toUpperCase();
+            if (e.target.value && i < aantalBlokken - 1) {
+                const volgendeInput = container1.children[i + 1];
+                volgendeInput.focus();
+            }
         });
-    };
 
-    hiddenInput.addEventListener("input", updateBlokkenWeergave);
-    container1.appendChild(hiddenInput);
-    // const aantalBlokken = opdracht.aantalBlokken || 1;
+        input.addEventListener("keydown", (e) => {
+            if (e.key === "Backspace" && !e.target.value && i > 0) {
+                const vorigeInput = container1.children[i - 1];
+                vorigeInput.focus();
+                vorigeInput.value = "";
+            }
+        });
 
-    // // Geef het aantal blokken door aan de CSS
-    // container1.style.setProperty("--aantal-blokken", aantalBlokken);
-
-    // for (let i = 0; i < aantalBlokken; i++) {
-    //     const input = document.createElement("input");
-    //     input.type = "text";
-    //     input.classList.add("antwoordBlok");
-    //     input.maxLength = 1;
-    //     input.autocomplete = "off";
-
-    //     input.addEventListener("input", (e) => {
-    //         e.target.value = e.target.value.toUpperCase();
-    //         if (e.target.value && i < aantalBlokken - 1) {
-    //             const volgendeInput = container1.children[i + 1];
-    //             volgendeInput.focus();
-    //         }
-    //     });
-
-    //     input.addEventListener("keydown", (e) => {
-    //         if (e.key === "Backspace" && !e.target.value && i > 0) {
-    //             const vorigeInput = container1.children[i - 1];
-    //             vorigeInput.focus();
-    //             vorigeInput.value = "";
-    //         }
-    //     });
-
-    //     container1.appendChild(input);
-    // }
+        container1.appendChild(input);
+    }
 }
 
 
@@ -817,7 +770,12 @@ function verwerkActie() {
     let invoer;
 
     if (huidigeOpdrachtData.invoerType === "blokken") {
-        invoer = document.getElementById("blokkenInput").value
+        // Verzamel de inhoud van alle blokken
+        const blokken = document.querySelectorAll(".antwoordBlok");
+
+        invoer = Array.from(blokken)
+            .map(blok => blok.value)
+            .join("")
             .toUpperCase()
             .trim();
     }   else if (huidigeOpdrachtData.invoerType === "double") {
@@ -903,7 +861,9 @@ function verwerkActie() {
 
         // Disable the answer input after a correct answer
         if (huidigeOpdrachtData.invoerType === "blokken") {
-        document.getElementById("blokkenInput").disabled = true;
+            document.querySelectorAll(".antwoordBlok").forEach(blok => {
+                blok.disabled = true;
+            });
         } else if (huidigeOpdrachtData.invoerType === "double") {
             //Disable both double inputs
             document.getElementById("antwoordInput1").disabled = true;
