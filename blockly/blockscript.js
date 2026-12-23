@@ -314,7 +314,7 @@ function initBlockly() {
   }
 
   blocklyDiv.innerHTML = '';
-  const workspace = Blockly.inject('blocklyDiv', {
+  workspace = Blockly.inject('blocklyDiv', {
     toolbox: toolboxElement,
     trashcan: true,
     horizontalLayout: true, 
