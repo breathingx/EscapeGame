@@ -320,7 +320,8 @@ function initBlockly() {
     horizontalLayout: true, 
     toolboxPosition: 'start',
     scrollbars: false,
-    renderer: 'geras' 
+    renderer: 'geras',
+    media: 'blockly/media/',
   });
   const workspaceBlocksElement = document.getElementById('workspaceBlocks');
   if (workspaceBlocksElement) {
